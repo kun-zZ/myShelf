@@ -1,6 +1,6 @@
 # myShelf
 
-A cozy, hand-drawn digital room: a wobbly "Squigglevision" shelf full of little objects, a window that follows the time of day and weather, a lofi radio, a sleepy cat, and an avatar working at a desk. Use it as a browser homepage or an idle tab.
+A cozy, digital room: a wobbly "Squigglevision" shelf full of little objects, a window that follows the time of day and weather, a lofi radio, a sleepy cat, and an avatar working at a desk. Use it as a browser homepage or an idle tab.
 
 It is a single static HTML file. There is no build step, no framework and no backend.
 
